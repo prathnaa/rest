@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ATS Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ATS Resume Analyzer & Optimizer</h1>
+        <p>Improve your resume to pass ATS filters</p>
+    </header>
+
+    <section class="container">
+
+        <div class="input-box">
+            <h2>Upload Resume</h2>
+            <input type="file">
+        </div>
+
+        <div class="input-box">
+            <h2>Job Description</h2>
+            <textarea placeholder="Paste job description here..."></textarea>
+        </div>
+
+        <button onclick="analyze()">Analyze</button>
+
+        <div class="output-box" id="result">
+            <h2>Result</h2>
+            <p><strong>ATS Score:</strong> --%</p>
+            <p><strong>Matched Keywords:</strong> --</p>
+            <p><strong>Missing Keywords:</strong> --</p>
+            <p><strong>Suggestions:</strong> --</p>
+        </div>
+
+    </section>
+
+    <section class="flowchart">
+        <h2>System Flowchart</h2>
+        <img src="flowchart.png" alt="Flowchart">
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
